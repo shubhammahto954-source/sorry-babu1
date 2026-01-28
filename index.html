@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sorry Meri Jaan ❤️</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap');
+
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+}
+
+body{
+  height:100vh;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  font-family:'Poppins',sans-serif;
+  background: radial-gradient(circle at top, #ffdde1, #ee9ca7);
+}
+
+/* Card */
+.container{
+  background:#ffffffdd;
+  width:320px;
+  max-width:90vw;
+  padding:25px 20px 30px;
+  border-radius:20px;
+  box-shadow:0 20px 40px rgba(0,0,0,0.18);
+  text-align:center;
+  position:relative;
+  overflow:hidden;
+}
+
+/* Floating hearts */
+.heart{
+  position:absolute;
+  width:18px;
+  height:18px;
+  background:#ff4b6e;
+  transform:rotate(-45deg);
+  animation:float 6s linear infinite;
+  opacity:0.8;
+}
+.heart::before,
+.heart::after{
+  content:"";
+  position:absolute;
+  width:18px;
+  height:18px;
+  background:#ff4b6e;
+  border-radius:50%;
+}
+.heart::before{
+  top:-9px;
+  left:0;
+}
+.heart::after{
+  left:9px;
+  top:0;
+}
+.heart.h1{top:10%;left:10%;animation-delay:0s;}
+.heart.h2{top:15%;right:15%;animation-delay:1s;}
+.heart.h3{bottom:15%;left:5%;animation-delay:2s;}
+.heart.h4{bottom:10%;right:10%;animation-delay:3s;}
+
+@keyframes float{
+  0%{transform:translateY(20px) rotate(-45deg);opacity:0;}
+  40%{opacity:0.9;}
+  100%{transform:translateY(-40px) rotate(-45deg);opacity:0;}
+}
+
+/* Big heart */
+.big-heart{
+  width:70px;
+  height:70px;
+  background:#ff4b6e;
+  margin:0 auto 15px;
+  position:relative;
+  transform:rotate(-45deg);
+  animation:beat 0.9s infinite;
+}
+.big-heart::before,
+.big-heart::after{
+  content:"";
+  position:absolute;
+  width:70px;
+  height:70px;
+  background:#ff4b6e;
+  border-radius:50%;
+}
+.big-heart::before{
+  top:-35px;
+  left:0;
+}
+.big-heart::after{
+  left:35px;
+  top:0;
+}
+
+@keyframes beat{
+  0%,40%,100%{transform:scale(1) rotate(-45deg);}
+  25%,60%{transform:scale(1.12) rotate(-45deg);}
+}
+
+/* Text */
+h1{
+  font-size:22px;
+  margin-bottom:6px;
+  color:#ff2f5b;
+}
+h2{
+  font-size:16px;
+  margin-bottom:15px;
+  font-weight:500;
+  color:#444;
+}
+p{
+  font-size:13px;
+  line-height:1.6;
+  color:#555;
+  margin-bottom:14px;
+}
+.highlight{
+  color:#ff2f5b;
+  font-weight:600;
+}
+
+/* Button */
+button{
+  margin-top:8px;
+  padding:9px 16px;
+  border:none;
+  border-radius:999px;
+  background:#ff2f5b;
+  color:#fff;
+  font-size:13px;
+  cursor:pointer;
+  box-shadow:0 8px 18px rgba(255,47,91,0.4);
+  transition:transform 0.15s ease, box-shadow 0.15s ease;
+}
+button:hover{
+  transform:translateY(-2px);
+  box-shadow:0 12px 22px rgba(255,47,91,0.55);
+}
+button:active{
+  transform:translateY(0);
+  box-shadow:0 6px 14px rgba(255,47,91,0.4);
+}
+.small{
+  font-size:11px;
+  color:#777;
+  margin-top:6px;
+}
+</style>
+</head>
+<body>
+
+<div class="container">
+  <div class="heart h1"></div>
+  <div class="heart h2"></div>
+  <div class="heart h3"></div>
+  <div class="heart h4"></div>
+
+  <div class="big-heart"></div>
+
+  <h1>I'm really sorry ❤️</h1>
+  <h2>Mujhse galti ho gayi, par feelings bilkul sachchi hain.</h2>
+
+  <p>
+    Main perfect nahi ho sakta, par <span class="highlight">tere bina bilkul adhura hoon</span>.
+    Mujhe ek chhota sa chance de de, main tujhe har roz 
+    khush rakhne ki poori koshish karunga.
+  </p>
+
+  <p>
+    Agar tu abhi bhi gussa hai, to main chup-chaap tera gussa bhi 
+    accept karunga, bas tu meri life se door mat jaana.
+  </p>
+
+  <button onclick="alert('Thank you, meri jaan 😊')">
+    Agar thoda sa bhi gussa kam hua ho, yeh dabana 💕
+  </button>
+
+  <div class="small">
+    Made only for you, ekdum dil se.
+  </div>
+</div>
+
+</body>
+</html>
